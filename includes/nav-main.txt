@@ -1,0 +1,13 @@
+		<!-- SIDE MENU ================================================= -->
+
+		<div id="left-menu" class="lcars-column start-space lcars-u-1" style="text-transform: uppercase; font-size: .8rem;">
+			<a href="https://elonn.com"><div class="lcars-element button lcars-chestnut-rose-bg">Home</div></a>
+			<a href="https://elonara.com" target="blank"><div class="lcars-element button">Elonara</div></a>
+			<a href="https://breakminder.com" target="blank"><div class="lcars-element button">BreakMinder</div></a>
+			<a href="https://dinghyminder.com" target="blank"><div class="lcars-element button">DinghyMinder</div></a>
+			<a href="https://elonn.com/notes.html"><div class="lcars-element button">Notes</div></a>
+			<a href="https://elonn.com/about.html"><div class="lcars-element button">About</div></a>
+			<a href="https://github.com/joernweissenborn/lcars" target="_blank"><div class="lcars-element button lcars-lavender-purple-bg">SRC</div></a>
+			<!-- FILLER -->
+			<div class="lcars-bar lcars-u-1"></div>
+		</div>
